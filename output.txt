@@ -1,0 +1,10 @@
+# Captured 2026-12-14 on Ubuntu 24.04, Python 3.12 (case venv).
+# Command: python poc.py
+[shim] passthrough bwrap at /tmp/d3-012-xhv8tcfj/shim/bwrap
+[1/3] starting model-context-shell over stdio
+tools: list_available_shell_commands, execute_pipeline, list_all_tools, get_tool_details
+[2/3] calling execute_pipeline with awk system()
+tool response: uid=1010(D2023jy) gid=1010(D2023jy) groups=1010(D2023jy),984(docker)
+[3/3] checking the output
+PASS: awk's system() executed a non-allowlisted command (id)
+
